@@ -51,6 +51,8 @@ Daily solutions for **GeeksforGeeks Problem of the Day (POTD)** and **LeetCode (
 
 | Problem File | Problem Title / Topic | Difficulty |
 | :--- | :--- | :--- |
+| [`SqrtX.java`](./LeetCode/SqrtX.java) | LeetCode 69 - Binary Search on Answer | Easy |
+| [`SummaryRanges.java`](./LeetCode/SummaryRanges.java) | LeetCode 228 - Consecutive Scan / Two Pointers | Easy |
 | [`ContainsDuplicateII.java`](./LeetCode/ContainsDuplicateII.java) | LeetCode 219 - Sliding Window / HashSet | Easy |
 | [`HappyNumber.java`](./LeetCode/HappyNumber.java) | LeetCode 202 - Floyd's Cycle Detection / Math | Easy |
 | [`WordPattern.java`](./LeetCode/WordPattern.java) | LeetCode 290 - Bi-directional HashMaps | Easy |
