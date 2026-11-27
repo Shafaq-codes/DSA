@@ -16,6 +16,7 @@ Daily solutions for **GeeksforGeeks Problem of the Day (POTD)** and **LeetCode (
 
 | Problem File | Topic / Approach | Difficulty |
 | :--- | :--- | :--- |
+| [`CountEdgesInGraph.java`](./GeeksforGeeks/CountEdgesInGraph.java) | Handshaking Lemma (Degrees Sum / 2) | Easy |
 | [`XOROfNumberRange.java`](./GeeksforGeeks/XOROfNumberRange.java) | Periodicity of XOR (1 to N) Math Trick | Easy |
 | [`StockBuyAndSellMax2TransactionsAllowed.java`](./GeeksforGeeks/StockBuyAndSellMax2TransactionsAllowed.java) | State Tracking DP (Max 2 Transactions) | Hard |
 | [`IntersectionPointInYShapedLinkedLists.java`](./GeeksforGeeks/IntersectionPointInYShapedLinkedLists.java) | Two Pointers Traversal | Medium |
