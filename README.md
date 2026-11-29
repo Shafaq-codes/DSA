@@ -16,6 +16,7 @@ Daily solutions for **GeeksforGeeks Problem of the Day (POTD)** and **LeetCode (
 
 | Problem File | Topic / Approach | Difficulty |
 | :--- | :--- | :--- |
+| [`MinimumEdgesBetweenTwoVertices.java`](./GeeksforGeeks/MinimumEdgesBetweenTwoVertices.java) | BFS Level-Order Shortest Path | Easy |
 | [`PathExistsBetweenTwoVertices.java`](./GeeksforGeeks/PathExistsBetweenTwoVertices.java) | BFS Graph Reachability | Easy |
 | [`CountEdgesInGraph.java`](./GeeksforGeeks/CountEdgesInGraph.java) | Handshaking Lemma (Degrees Sum / 2) | Easy |
 | [`XOROfNumberRange.java`](./GeeksforGeeks/XOROfNumberRange.java) | Periodicity of XOR (1 to N) Math Trick | Easy |
