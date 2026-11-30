@@ -16,6 +16,7 @@ Daily solutions for **GeeksforGeeks Problem of the Day (POTD)** and **LeetCode (
 
 | Problem File | Topic / Approach | Difficulty |
 | :--- | :--- | :--- |
+| [`CountPathsBetweenTwoVertices.java`](./GeeksforGeeks/CountPathsBetweenTwoVertices.java) | Memoized DFS / DP on DAG | Medium |
 | [`MinimumEdgesBetweenTwoVertices.java`](./GeeksforGeeks/MinimumEdgesBetweenTwoVertices.java) | BFS Level-Order Shortest Path | Easy |
 | [`PathExistsBetweenTwoVertices.java`](./GeeksforGeeks/PathExistsBetweenTwoVertices.java) | BFS Graph Reachability | Easy |
 | [`CountEdgesInGraph.java`](./GeeksforGeeks/CountEdgesInGraph.java) | Handshaking Lemma (Degrees Sum / 2) | Easy |
